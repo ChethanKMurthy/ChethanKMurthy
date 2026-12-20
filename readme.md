@@ -1,7 +1,6 @@
 # Chethan K Murthy
 
-AI engineer and quant researcher in Bengaluru. I build LLM systems where every output can be traced back to its evidence, and pricing and risk engines for derivatives.
-
+AI engineer and quant researcher in Bengaluru. This profile is a collection of my "2AM" eureka moments  
 B.Tech CSE (AI & ML), Dayananda Sagar University. Previously Quantitative Research Analyst at Carlsen Capital.
 
 [LinkedIn](https://www.linkedin.com/in/chethan-k-murthy-37b023319/) · [Email](mailto:chethankeshavmurthy@gmail.com)
